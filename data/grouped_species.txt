@@ -1,0 +1,13 @@
+# Main species and aliases (one per line). First token = main, rest = aliases.
+# Electronic excited states
+O2 O2(A1)  O2(B1)  O2*  O2(V1)  O2(V2)  O2(V3)  O2(V4)
+N2(A) N2(A3,v0-4)  N2(A3,v5-9)  N2(A3,v10-)
+N2(B) N2(B3)   N2(W3)   N2(B'3)
+N2(a') N2(a'1)  N2(a1)   N2(w1)
+N2(C) N2(C3)   N2(E3)   N2(a''1)
+# Ground-state vibrational levels -> lump into parent
+N2 N2(V1)  N2(V2)  N2(V3)  N2(V4)  N2(V5)  N2(V6)  N2(V7)  N2(V8)
+NH3 NH3(V2)  NH3(V4)  NH3(V13)
+O2 O2(ROT)
+N2 N2(ROT)
+N2 N2(V1RES)

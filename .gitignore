@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# rat run artefacts
+outputs/
+out/
+*.bson
+*.dot
+examples/**/out/
+
+# OS
+.DS_Store
+Thumbs.db

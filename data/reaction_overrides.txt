@@ -1,0 +1,16 @@
+# Reaction overrides for dissociative excitation processes.
+# Format: <BSON kn_ column suffix>  <TAB>  <actual reaction string>
+#
+# When the BSON stores a BOLSIG cross-section label (e.g. bolsig:NH3=>NH3(E2))
+# but the actual chemical products are DIFFERENT from what the label implies,
+# the pipeline would incorrectly alias the label species back to the parent
+# (e.g. NH3(E2) -> NH3), creating a self-loop that gets filtered out.
+#
+# This file provides the correct product mapping so the pipeline uses the
+# true chemical products instead of the BOLSIG label.
+#
+# Source: kinet_Zhong2023_nh3-corr-nrg-v1(1).inp, lines 140, 142, 148.
+
+bolsig:NH3->NH3(E1)	E+NH3->E+NH2+H
+bolsig:NH3->NH3(E2)	E+NH3->E+NH+H2
+bolsig:N2->N2(SUM)	E+N2->E+N+N(2d)
